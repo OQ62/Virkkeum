@@ -1,0 +1,3 @@
+Model and label map distributed by k2-fsa under Apache-2.0; see upstream README.md and LICENSE.
+https://k2-fsa.github.io/sherpa/onnx/audio-tagging/pretrained_models.html
+https://huggingface.co/k2-fsa/sherpa-onnx-zipformer-small-audio-tagging-2024-04-15
